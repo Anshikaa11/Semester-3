@@ -17,8 +17,11 @@ This repository contains my Semester 3 coursework, hands-on data analytics proje
 
 ---
 
-## 🧪 Lab Experiments (`EXP4` – `EXP 8 Final`)
+## 🧪 Lab Experiments (`EXP1` – `EXP 8 Final`)
 
+- **[EXP1.ipynb](EXP1.ipynb)** — Descriptive Statistics & Exploratory Data Analysis (Netflix Shows Dataset).
+- **[EXP2.ipynb](EXP2.ipynb)** — Data Cleaning, Missing Value Imputation (Simple & KNN Imputer), and Outlier Handling (Amazon Sales Dataset).
+- **[EXP3.ipynb](EXP3.ipynb)** — Hypothesis Testing: Independent Samples T-Test, Levene's Test & Chi-Squared Test (UCI Heart Disease Dataset).
 - **[EXP4.ipynb](EXP4.ipynb)** — Simple & Multiple Linear Regression and Logistic Regression (E-Commerce Delivery & Shipping Data).
 - **[EXP5.ipynb](EXP5.ipynb)** — Exploratory Data Analysis & Visualization (Seoul Bike Sharing Demand).
 - **[EXP6.ipynb](EXP6.ipynb)** — Unsupervised Clustering with K-Means, K-Means++, and Mini-Batch K-Means (Online Shoppers Purchasing Intention).
